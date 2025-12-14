@@ -1,0 +1,23 @@
+<Window x:Class="TaskApp.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:TaskApp.ViewModels"
+        Title="Task Manager" Height="300" Width="400">
+
+    <!-- TODO:
+         この Window の DataContext に MainViewModel を設定してください -->
+
+    <StackPanel Margin="10">
+
+        <!-- TODO:
+             NewTaskTitle と TwoWay バインディングする TextBox を作成してください -->
+
+        <!-- TODO:
+             AddTaskCommand とバインディングする Button を作成してください -->
+
+        <!-- TODO:
+             Tasks を ItemsSource にバインディングする ListBox を作成し、
+             タスクの Title を表示してください -->
+
+    </StackPanel>
+</Window>
